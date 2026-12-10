@@ -47,5 +47,5 @@ solutions, and I'm looking for an opportunity to grow in a real-world IT role.
 
 📫 Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](Email to: Mathyemokaloni@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](: Mathyemokaloni@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reggie-mokaloni-365342364?utm_source=share_via&utm_content=profile&utm_medium=member_andriod)
